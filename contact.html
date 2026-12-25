@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FAF7F2">
+    <meta name="description" content="Контакти студії інтер’єрного дизайну «Простір» у Дніпрі.">
+    <title>Контакти — Простір</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tailwind.min.css">
+    <script>
+      try {
+        const theme = localStorage.getItem('prostir-theme');
+        if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (error) {
+        console.warn('Не вдалося прочитати збережену тему.', error);
+      }
+    </script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-4 focus:py-3 dark:focus:bg-dark-surface" href="#main">Перейти до вмісту</a>
+    <header class="border-b border-ink/10 dark:border-dark-ink/10">
+      <div class="site-container flex min-h-20 items-center justify-between gap-4 py-3">
+        <a class="inline-flex min-h-11 items-center gap-2 font-display text-xl font-semibold text-ink no-underline dark:text-dark-ink" href="index.html" aria-label="Простір — на головну"><span class="grid h-9 w-9 place-items-center rounded-full bg-accent text-sm text-white dark:bg-dark-accent dark:text-dark-canvas" aria-hidden="true">П</span>Простір</a>
+        <nav id="site-nav" data-site-nav class="absolute left-0 right-0 top-20 z-20 hidden border-b border-ink/10 bg-canvas px-5 py-4 dark:border-dark-ink/10 dark:bg-dark-canvas md:static md:block md:border-0 md:bg-transparent md:p-0 dark:md:bg-transparent" aria-label="Головна навігація">
+          <ul class="flex flex-col gap-1 md:flex-row md:items-center md:gap-6">
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="index.html">Головна</a></li>
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="portfolio.html">Портфоліо</a></li>
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="services.html">Послуги</a></li>
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="about.html">Про нас</a></li>
+            <li><a class="flex min-h-11 items-center font-medium text-accent no-underline dark:text-dark-accent" href="contact.html" aria-current="page">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button class="grid min-h-11 min-w-11 place-items-center rounded-full border border-ink/15 text-xl hover:border-accent dark:border-dark-ink/20 dark:hover:border-dark-accent" type="button" data-theme-toggle aria-label="Увімкнути темну тему" aria-pressed="false"><span data-theme-icon aria-hidden="true">◐</span></button>
+          <button class="grid min-h-11 min-w-11 place-items-center rounded-full border border-ink/15 md:hidden dark:border-dark-ink/20" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Відкрити меню"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="site-container pb-10 pt-14 sm:pb-14 sm:pt-20">
+        <p class="eyebrow">Контакти</p>
+        <h1>Почнімо з розмови</h1>
+        <p class="mt-5 max-w-2xl text-ink/75 dark:text-dark-ink/75">Поділіться кількома словами про простір і те, яким ви хочете його відчувати. Ми відповімо та домовимося про наступний крок.</p>
+      </section>
+      <section class="site-container grid gap-6 pb-16 sm:pb-24 lg:grid-cols-[.9fr_1.1fr]">
+        <div class="space-y-4">
+          <article class="surface-card"><p class="eyebrow">Електронна пошта</p><a class="text-lg font-semibold text-accent dark:text-dark-accent" href="mailto:hello@prostir.design">hello@prostir.design</a></article>
+          <article class="surface-card"><p class="eyebrow">Телефон</p><a class="text-lg font-semibold text-accent dark:text-dark-accent" href="tel:+380501234567">+38 (050) 123-45-67</a><p class="mt-2 text-xs text-ink/60 dark:text-dark-ink/60">Демонстраційний номер для навчального проєкту.</p></article>
+          <article class="surface-card"><p class="eyebrow">Місто</p><p class="text-lg font-semibold">Дніпро, Україна</p><p class="mt-2 text-sm text-ink/70 dark:text-dark-ink/70">Зустрічі — за попередньою домовленістю.</p></article>
+        </div>
+        <div class="flex min-h-80 flex-col justify-between overflow-hidden rounded-2xl bg-[#D9C8B5] p-6 sm:min-h-[30rem] sm:p-10">
+          <div><p class="text-xs font-semibold uppercase tracking-[0.18em] text-ink/70">Відкриті до нових проєктів</p><h2 class="mt-3 max-w-md">Знайдемо рішення, яке пасуватиме саме вам</h2></div>
+          <div class="self-end rounded-2xl bg-surface/90 p-5 text-sm text-ink shadow-soft dark:bg-dark-surface/90 dark:text-dark-ink"><p class="font-semibold">Студія «Простір»</p><p class="mt-1">Дніпро · Україна · онлайн</p></div>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-ink/10 dark:border-dark-ink/10">
+      <div class="site-container grid gap-8 py-10 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr]">
+        <div><a class="font-display text-xl font-semibold no-underline" href="index.html">Простір</a><p class="mt-3 max-w-xs text-sm text-ink/65 dark:text-dark-ink/65">Інтер’єри, у яких форма підтримує життя.</p></div>
+        <div><h2 class="font-sans text-sm font-semibold">Навігація</h2><ul class="mt-3 space-y-2 text-sm"><li><a href="portfolio.html">Портфоліо</a></li><li><a href="services.html">Послуги</a></li><li><a href="about.html">Про студію</a></li></ul></div>
+        <div><h2 class="font-sans text-sm font-semibold">На зв’язку</h2><p class="mt-3 text-sm">Дніпро, Україна</p><a class="mt-2 inline-block text-sm" href="mailto:hello@prostir.design">hello@prostir.design</a></div>
+      </div>
+      <div class="site-container border-t border-ink/10 py-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60"><p>© 2026 Простір. Навчальний проєкт.</p></div>
+    </footer>
+  </body>
+</html>

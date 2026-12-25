@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-body text-ink antialiased transition-colors duration-200 dark:bg-dark-canvas dark:text-dark-ink;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-semibold;
+  }
+
+  h1 {
+    @apply text-h1;
+  }
+
+  h2 {
+    @apply text-h2;
+  }
+
+  h3 {
+    @apply text-h3;
+  }
+
+  a {
+    @apply underline-offset-4;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-accent dark:outline-dark-accent;
+  }
+
+  ::selection {
+    @apply bg-accent text-white dark:bg-dark-accent dark:text-dark-canvas;
+  }
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-space {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .eyebrow {
+    @apply mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-accent dark:text-dark-accent;
+  }
+
+  .button-primary {
+    @apply inline-flex min-h-11 items-center justify-center rounded-full bg-accent px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#7D3924] dark:bg-dark-accent dark:text-dark-canvas dark:hover:bg-[#F0B39A];
+  }
+
+  .button-secondary {
+    @apply inline-flex min-h-11 items-center justify-center rounded-full border border-ink/20 px-6 py-3 text-center text-sm font-semibold transition hover:border-accent hover:text-accent dark:border-dark-ink/25 dark:hover:border-dark-accent dark:hover:text-dark-accent;
+  }
+
+  .surface-card {
+    @apply rounded-2xl bg-surface p-6 shadow-soft dark:bg-dark-surface sm:p-8;
+  }
+
+  .project-art {
+    @apply relative flex min-h-64 items-end overflow-hidden rounded-2xl p-6 text-white sm:min-h-80;
+  }
+
+  .project-art::before,
+  .project-art::after {
+    content: '';
+    @apply absolute block;
+  }
+
+  .project-art::before {
+    @apply inset-0 transition-transform duration-500;
+    background: linear-gradient(145deg, rgba(20, 17, 15, 0.02), rgba(20, 17, 15, 0.54));
+  }
+
+  .project-art:hover::before {
+    transform: scale(1.04);
+  }
+
+  .project-art > * {
+    @apply relative z-10;
+  }
+
+  .art-apartment {
+    background: linear-gradient(135deg, #c9ab91 0%, #e8d8c6 44%, #8a725f 100%);
+  }
+
+  .art-cafe {
+    background: linear-gradient(135deg, #52645a 0%, #a68b70 52%, #d7c1a8 100%);
+  }
+
+  .art-house {
+    background: linear-gradient(135deg, #9d725c 0%, #d2b69a 48%, #74806e 100%);
+  }
+
+  .art-studio {
+    background: linear-gradient(135deg, #55534e 0%, #a9937e 48%, #d7c6b5 100%);
+  }
+}
+
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 52px;
+  }
+
+  h2 {
+    font-size: 36px;
+  }
+
+  h3 {
+    font-size: 24px;
+  }
+
+  body {
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

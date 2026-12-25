@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FAF7F2">
+    <meta name="description" content="Портфоліо інтер’єрної студії «Простір» у Дніпрі: житлові та комерційні простори.">
+    <title>Портфоліо — Простір</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/tailwind.min.css">
+    <script>
+      try {
+        const theme = localStorage.getItem('prostir-theme');
+        if (theme === 'dark' || (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (error) {
+        console.warn('Не вдалося прочитати збережену тему.', error);
+      }
+    </script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-surface focus:px-4 focus:py-3 dark:focus:bg-dark-surface" href="#main">Перейти до вмісту</a>
+    <header class="border-b border-ink/10 dark:border-dark-ink/10">
+      <div class="site-container flex min-h-20 items-center justify-between gap-4 py-3">
+        <a class="inline-flex min-h-11 items-center gap-2 font-display text-xl font-semibold text-ink no-underline dark:text-dark-ink" href="index.html" aria-label="Простір — на головну"><span class="grid h-9 w-9 place-items-center rounded-full bg-accent text-sm text-white dark:bg-dark-accent dark:text-dark-canvas" aria-hidden="true">П</span>Простір</a>
+        <nav id="site-nav" data-site-nav class="absolute left-0 right-0 top-20 z-20 hidden border-b border-ink/10 bg-canvas px-5 py-4 dark:border-dark-ink/10 dark:bg-dark-canvas md:static md:block md:border-0 md:bg-transparent md:p-0 dark:md:bg-transparent" aria-label="Головна навігація">
+          <ul class="flex flex-col gap-1 md:flex-row md:items-center md:gap-6">
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="index.html">Головна</a></li>
+            <li><a class="flex min-h-11 items-center font-medium text-accent no-underline dark:text-dark-accent" href="portfolio.html" aria-current="page">Портфоліо</a></li>
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="services.html">Послуги</a></li>
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="about.html">Про нас</a></li>
+            <li><a class="flex min-h-11 items-center font-medium hover:text-accent dark:hover:text-dark-accent" href="contact.html">Контакти</a></li>
+          </ul>
+        </nav>
+        <div class="flex items-center gap-2">
+          <button class="grid min-h-11 min-w-11 place-items-center rounded-full border border-ink/15 text-xl hover:border-accent dark:border-dark-ink/20 dark:hover:border-dark-accent" type="button" data-theme-toggle aria-label="Увімкнути темну тему" aria-pressed="false"><span data-theme-icon aria-hidden="true">◐</span></button>
+          <button class="grid min-h-11 min-w-11 place-items-center rounded-full border border-ink/15 md:hidden dark:border-dark-ink/20" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Відкрити меню"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="site-container pb-10 pt-14 sm:pb-14 sm:pt-20">
+        <p class="eyebrow">Вибрані історії</p>
+        <h1>Портфоліо</h1>
+        <p class="mt-5 max-w-2xl text-ink/75 dark:text-dark-ink/75">Кожен простір починається з людей, які в ньому житимуть або працюватимуть. Тут — кілька навчальних концепцій студії.</p>
+      </section>
+      <section class="site-container pb-16 sm:pb-24" aria-label="Проєкти студії">
+        <div class="grid gap-6 md:grid-cols-2">
+          <article id="quiet-center" class="surface-card p-4 sm:p-5">
+            <div class="project-art art-apartment min-h-64 sm:min-h-80"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Житловий простір</span></div>
+            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Квартира · 78 м² · Сучасна класика</p><h2 class="mt-2 text-2xl">Тиха квартира в центрі</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> розрізнені зони та застаріле оздоблення. <strong>Стало:</strong> цілісний інтер’єр із продуманим зберіганням.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Повний проєкт</p></div>
+          </article>
+          <article id="green-corner" class="surface-card p-4 sm:p-5">
+            <div class="project-art art-cafe min-h-64 sm:min-h-80"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Комерційний простір</span></div>
+            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Кав’ярня · 112 м² · Теплий мінімалізм</p><h2 class="mt-2 text-2xl">«Зелений кут»</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> порожнє приміщення без виразного сценарію. <strong>Стало:</strong> затишна кав’ярня з відкритою посадкою.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Дизайн-концепція</p></div>
+          </article>
+          <article id="light-home" class="surface-card p-4 sm:p-5">
+            <div class="project-art art-house min-h-64 sm:min-h-80"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Житловий простір</span></div>
+            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Будинок · 146 м² · Скандинавський</p><h2 class="mt-2 text-2xl">Дім біля парку</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> незонований простір із базовим оздобленням. <strong>Стало:</strong> світлий сімейний дім із гнучкими зонами.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Повний проєкт</p></div>
+          </article>
+          <article id="soft-studio" class="surface-card p-4 sm:p-5">
+            <div class="project-art art-studio min-h-64 sm:min-h-80"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Житловий простір</span></div>
+            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Квартира · 42 м² · М’який мінімалізм</p><h2 class="mt-2 text-2xl">Студія для двох</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> компактне помешкання з невдалим розташуванням меблів. <strong>Стало:</strong> функціональна студія з місцями для роботи й відпочинку.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Планування</p></div>
+          </article>
+        </div>
+        <p class="mt-8 text-xs text-ink/60 dark:text-dark-ink/60">Візуальні картки та описи — демонстраційні матеріали навчального проєкту.</p>
+      </section>
+    </main>
+    <footer class="border-t border-ink/10 dark:border-dark-ink/10">
+      <div class="site-container grid gap-8 py-10 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr]">
+        <div><a class="font-display text-xl font-semibold no-underline" href="index.html">Простір</a><p class="mt-3 max-w-xs text-sm text-ink/65 dark:text-dark-ink/65">Інтер’єри, у яких форма підтримує життя.</p></div>
+        <div><h2 class="font-sans text-sm font-semibold">Навігація</h2><ul class="mt-3 space-y-2 text-sm"><li><a href="portfolio.html" aria-current="page">Портфоліо</a></li><li><a href="services.html">Послуги</a></li><li><a href="about.html">Про студію</a></li></ul></div>
+        <div><h2 class="font-sans text-sm font-semibold">На зв’язку</h2><p class="mt-3 text-sm">Дніпро, Україна</p><a class="mt-2 inline-block text-sm" href="mailto:hello@prostir.design">hello@prostir.design</a></div>
+      </div>
+      <div class="site-container border-t border-ink/10 py-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60"><p>© 2026 Простір. Навчальний проєкт.</p></div>
+    </footer>
+  </body>
+</html>

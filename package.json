@@ -1,0 +1,12 @@
+{
+  "name": "prostir-interior-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Навчальний сайт студії інтер'єрного дизайну «Простір»",
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/input.css -o ./css/tailwind.min.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
