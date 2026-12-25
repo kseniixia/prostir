@@ -3,40 +3,52 @@
     {
       "id": "quiet-center",
       "title": "Тиха квартира в центрі",
+      "cover": "assets/images/after1.webp",
       "type": "Квартира",
       "area": 78,
       "style": "Сучасна класика",
       "package": "Повний проєкт",
-      "before": "assets/images/before1.jpeg",
-      "after": "assets/images/after1.jpeg"
+      "beforeDescription": "Квартира з розрізненими зонами та застарілим оздобленням",
+      "afterDescription": "Спокійний цілісний інтер’єр із продуманим зберіганням",
+      "before": "assets/images/before1.webp",
+      "after": "assets/images/after1.webp"
     },
     {
       "id": "green-corner",
       "title": "Кав’ярня «Зелений кут»",
+      "cover": "assets/images/commercial.webp",
       "type": "Комерційний простір",
       "area": 112,
       "style": "Теплий мінімалізм",
       "package": "Дизайн-концепція",
+      "beforeDescription": "Порожнє приміщення без виразного сценарію для гостей",
+      "afterDescription": "Затишна кав’ярня з відкритою посадкою та природними фактурами",
       "before": "",
       "after": ""
     },
     {
       "id": "light-home",
       "title": "Дім біля парку",
+      "cover": "assets/images/after2.webp",
       "type": "Будинок",
       "area": 146,
       "style": "Скандинавський",
       "package": "Повний проєкт",
-      "before": "",
-      "after": ""
+      "beforeDescription": "Незонований простір із базовим ремонтом від забудовника",
+      "afterDescription": "Світлий сімейний дім із гнучкими зонами відпочинку",
+      "before": "assets/images/before2.webp",
+      "after": "assets/images/after2.webp"
     },
     {
       "id": "soft-studio",
       "title": "Студія для двох",
+      "cover": "assets/images/studio.webp",
       "type": "Квартира",
       "area": 42,
       "style": "М’який мінімалізм",
       "package": "Планування",
+      "beforeDescription": "Компактне помешкання з невдалим розташуванням меблів",
+      "afterDescription": "Функціональна студія з окремими місцями для роботи й відпочинку",
       "before": "",
       "after": ""
     }
@@ -97,6 +109,5 @@
       "name": "Ірина Л.",
       "text": "Концепція кав’ярні вийшла теплою та практичною — саме такою, якою ми її уявляли."
     }
-  ],
-  "educational_note": "Відгуки та проєкти вигадані й створені для навчального проєкту."
+  ]
 }

@@ -51,7 +51,29 @@ function createComparison(project) {
   divider.append(handle);
 
   frame.append(afterImage, beforeImage, beforeLabel, afterLabel, range, divider);
-  card.append(heading, frame);
+
+  const details = document.createElement('div');
+  details.className = 'mt-4 space-y-2 text-sm text-ink/75 dark:text-dark-ink/75';
+
+  const projectMeta = document.createElement('p');
+  projectMeta.className = 'font-medium text-accent dark:text-dark-accent';
+  projectMeta.textContent = `${project.type} · ${project.area} м²`;
+  details.append(projectMeta);
+
+  for (const [label, description] of [
+    ['Було:', project.beforeDescription],
+    ['Стало:', project.afterDescription]
+  ]) {
+    if (typeof description !== 'string' || !description.trim()) continue;
+
+    const line = document.createElement('p');
+    const labelElement = document.createElement('strong');
+    labelElement.textContent = `${label} `;
+    line.append(labelElement, document.createTextNode(description));
+    details.append(line);
+  }
+
+  card.append(heading, frame, details);
   return card;
 }
 

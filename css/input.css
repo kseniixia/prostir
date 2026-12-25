@@ -90,8 +90,12 @@
   }
 
   .project-art::before {
-    @apply inset-0 transition-transform duration-500;
+    @apply inset-0 z-[1] transition-transform duration-500;
     background: linear-gradient(145deg, rgba(20, 17, 15, 0.02), rgba(20, 17, 15, 0.54));
+  }
+
+  .project-art .project-cover {
+    @apply absolute inset-0 z-0 h-full w-full object-cover;
   }
 
   .project-art:hover::before {
