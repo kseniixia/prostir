@@ -102,6 +102,88 @@
     @apply relative z-10;
   }
 
+  .comparison-card {
+    @apply min-w-0 overflow-hidden rounded-2xl bg-surface p-4 shadow-soft dark:bg-dark-surface sm:p-5;
+  }
+
+  .comparison-frame {
+    @apply relative isolate w-full overflow-hidden rounded-xl bg-ink/5 dark:bg-dark-ink/5;
+    aspect-ratio: 4 / 3;
+  }
+
+  .comparison-frame img {
+    @apply absolute inset-0 h-full w-full object-cover;
+  }
+
+  .comparison-before {
+    clip-path: inset(0 calc(100% - var(--comparison-position, 50%)) 0 0);
+  }
+
+  .comparison-label {
+    @apply absolute top-3 z-[2] rounded-full bg-surface/90 px-3 py-1 text-xs font-semibold text-ink shadow-sm dark:bg-dark-surface/90 dark:text-dark-ink;
+  }
+
+  .comparison-range {
+    @apply absolute inset-0 z-[3] m-0 h-full w-full appearance-none bg-transparent;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+
+  .comparison-range::-webkit-slider-runnable-track {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+  }
+
+  .comparison-range::-moz-range-track {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+  }
+
+  .comparison-range::-webkit-slider-thumb {
+    width: 44px;
+    height: 44px;
+    appearance: none;
+    border: 0;
+    background: transparent;
+  }
+
+  .comparison-range::-moz-range-thumb {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+  }
+
+  .comparison-range:focus-visible {
+    @apply rounded-xl outline outline-2 outline-offset-[-2px] outline-accent dark:outline-dark-accent;
+  }
+
+  .comparison-divider {
+    @apply pointer-events-none absolute inset-y-0 z-[2] w-0.5 bg-white shadow-[0_0_4px_rgba(0,0,0,0.55)];
+    left: var(--comparison-position, 50%);
+    transform: translateX(-50%);
+  }
+
+  .comparison-handle {
+    @apply absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center gap-1 rounded-full border-2 border-white bg-accent text-white shadow-lg dark:bg-dark-accent dark:text-dark-canvas;
+  }
+
+  .comparison-handle::before,
+  .comparison-handle::after {
+    content: '';
+    @apply h-3 w-0.5 rounded-full bg-current;
+  }
+
+  .comparison-handle::before {
+    @apply translate-x-0;
+  }
+
+  .comparison-handle::after {
+    @apply translate-x-0;
+  }
+
   .art-apartment {
     background: linear-gradient(135deg, #c9ab91 0%, #e8d8c6 44%, #8a725f 100%);
   }
