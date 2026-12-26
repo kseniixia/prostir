@@ -8,6 +8,7 @@
     <title>Портфоліо — Простір</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/tailwind.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.36/dist/fancybox/fancybox.css">
     <script>
       try {
         const theme = localStorage.getItem('prostir-theme');
@@ -46,31 +47,18 @@
         <h1>Портфоліо</h1>
         <p class="mt-5 max-w-2xl text-ink/75 dark:text-dark-ink/75">Кожен простір починається з людей, які в ньому житимуть або працюватимуть. Тут — кілька проєктів студії.</p>
       </section>
-      <section class="site-container pb-12 sm:pb-16" aria-labelledby="comparison-heading">
-        <p class="eyebrow">Порівняння</p>
-        <h2 id="comparison-heading">До / Після</h2>
-        <div class="mt-6 grid gap-6 md:grid-cols-2" data-comparisons aria-live="polite">
-          <p class="text-sm text-ink/70 dark:text-dark-ink/70" data-comparison-status>Завантажуємо проєкти…</p>
+      <section class="site-container pb-16 sm:pb-24" aria-label="Проєкти студії">
+        <div class="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2" data-project-catalog aria-live="polite">
+          <p class="text-sm text-ink/70 dark:text-dark-ink/70" data-project-status>Завантажуємо проєкти…</p>
         </div>
       </section>
-      <section class="site-container pb-16 sm:pb-24" aria-label="Проєкти студії">
-        <div class="grid gap-6 md:grid-cols-2">
-          <article id="quiet-center" class="surface-card p-4 sm:p-5">
-            <div class="project-art min-h-64 sm:min-h-80"><img class="project-cover" src="assets/images/after1.webp" alt="Світла вітальня квартири в сучасному класичному стилі" width="1200" height="675" loading="lazy"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Житловий простір</span></div>
-            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Квартира · 78 м² · Сучасна класика</p><h2 class="mt-2 text-2xl">Тиха квартира в центрі</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> розрізнені зони та застаріле оздоблення. <strong>Стало:</strong> цілісний інтер’єр із продуманим зберіганням.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Під ключ із авторським наглядом</p></div>
-          </article>
-          <article id="green-corner" class="surface-card p-4 sm:p-5">
-            <div class="project-art min-h-64 sm:min-h-80"><img class="project-cover" src="assets/images/commercial.webp" alt="Інтер’єр кав’ярні «Зелений кут» із теплими природними відтінками" width="1200" height="675" loading="lazy"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Комерційний простір</span></div>
-            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Кав’ярня · 112 м² · Теплий мінімалізм</p><h2 class="mt-2 text-2xl">«Зелений кут»</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> порожнє приміщення без виразного сценарію. <strong>Стало:</strong> затишна кав’ярня з відкритою посадкою.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Дизайн-проєкт</p></div>
-          </article>
-          <article id="light-home" class="surface-card p-4 sm:p-5">
-            <div class="project-art min-h-64 sm:min-h-80"><img class="project-cover" src="assets/images/after2.webp" alt="Світла вітальня заміського будинку біля парку" width="1200" height="675" loading="lazy"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Житловий простір</span></div>
-            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Будинок · 146 м² · Скандинавський</p><h2 class="mt-2 text-2xl">Дім біля парку</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> незонований простір із базовим оздобленням. <strong>Стало:</strong> світлий сімейний дім із гнучкими зонами.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Під ключ із авторським наглядом</p></div>
-          </article>
-          <article id="soft-studio" class="surface-card p-4 sm:p-5">
-            <div class="project-art min-h-64 sm:min-h-80"><img class="project-cover" src="assets/images/studio.webp" alt="Компактний інтер’єр сучасної квартири-студії" width="1200" height="675" loading="lazy"><span class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur">Житловий простір</span></div>
-            <div class="px-2 pb-2 pt-5"><p class="text-sm text-accent dark:text-dark-accent">Квартира · 42 м² · М’який мінімалізм</p><h2 class="mt-2 text-2xl">Студія для двох</h2><p class="mt-3 text-sm text-ink/75 dark:text-dark-ink/75"><strong>Було:</strong> компактне помешкання з невдалим розташуванням меблів. <strong>Стало:</strong> функціональна студія з місцями для роботи й відпочинку.</p><p class="mt-3 text-xs text-ink/60 dark:text-dark-ink/60">Пакет: Планування</p></div>
-          </article>
+      <section class="site-container pb-16 sm:pb-20">
+        <div class="surface-card flex flex-wrap items-center justify-between gap-6">
+          <div>
+            <p class="eyebrow">Наступний крок</p>
+            <h2>Хочете подібне рішення?</h2>
+          </div>
+          <a class="button-primary" href="services.html#calculator-heading">Розрахувати схоже</a>
         </div>
       </section>
     </main>
@@ -82,6 +70,7 @@
       </div>
       <div class="site-container border-t border-ink/10 py-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60"><p>© 2026 Простір.</p></div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0.36/dist/fancybox/fancybox.umd.js" defer></script>
     <script src="js/portfolio.js" defer></script>
   </body>
 </html>
