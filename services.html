@@ -48,11 +48,55 @@
       </section>
       <section class="site-container pb-16 sm:pb-24" aria-label="Пакети послуг">
         <div class="grid gap-5 lg:grid-cols-3">
-          <article class="surface-card flex flex-col"><p class="eyebrow">01 / Основа</p><h2 class="text-2xl">Планування</h2><p class="mt-3 text-sm text-ink/70 dark:text-dark-ink/70">Функціональна схема, яка допомагає використати кожен метр.</p><ul class="mt-6 space-y-3 text-sm"><li>Обговорення потреб і сценаріїв</li><li>Варіанти розташування зон</li><li>План меблів та обладнання</li></ul><p class="mt-auto border-t border-ink/10 pt-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60">Вартість, грн/м²: квартира 450 · будинок 500 · комерційний простір 550</p></article>
-          <article class="surface-card flex flex-col"><p class="eyebrow">02 / Образ</p><h2 class="text-2xl">Дизайн-концепція</h2><p class="mt-3 text-sm text-ink/70 dark:text-dark-ink/70">Цілісна візуальна мова, палітра та напрям для вашого інтер’єру.</p><ul class="mt-6 space-y-3 text-sm"><li>Усе з пакета «Планування»</li><li>Настрій, кольори й матеріали</li><li>Підбір референсів і предметів</li></ul><p class="mt-auto border-t border-ink/10 pt-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60">Вартість, грн/м²: квартира 900 · будинок 1 000 · комерційний простір 1 100</p></article>
-          <article class="surface-card flex flex-col border border-accent/30 dark:border-dark-accent/30"><p class="eyebrow">03 / Втілення</p><h2 class="text-2xl">Повний проєкт</h2><p class="mt-3 text-sm text-ink/70 dark:text-dark-ink/70">Детальна документація та підтримка для впевненого втілення задуму.</p><ul class="mt-6 space-y-3 text-sm"><li>Усе з пакета «Дизайн-концепція»</li><li>Креслення та специфікації</li><li>Консультаційний супровід</li></ul><p class="mt-auto border-t border-ink/10 pt-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60">Вартість, грн/м²: квартира 1 600 · будинок 1 750 · комерційний простір 1 900</p></article>
+          <article class="surface-card flex flex-col"><p class="eyebrow">01 / Основа</p><h2 class="text-2xl">Планування</h2><p class="mt-3 text-sm text-ink/70 dark:text-dark-ink/70">Функціональна схема, яка допомагає використати кожен метр.</p><ul class="mt-6 space-y-3 text-sm"><li>Обговорення потреб і сценаріїв</li><li>Варіанти розташування зон</li><li>План меблів та обладнання</li></ul><p class="mt-auto border-t border-ink/10 pt-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60">грн/м²: квартира 250 · будинок 300 · комерційне 325</p></article>
+          <article class="surface-card flex flex-col"><p class="eyebrow">02 / Образ</p><h2 class="text-2xl">Дизайн-проєкт</h2><p class="mt-3 text-sm text-ink/70 dark:text-dark-ink/70">Цілісна візуальна мова, палітра та напрям для вашого інтер’єру.</p><ul class="mt-6 space-y-3 text-sm"><li>Планування простору</li><li>Настрій, кольори й матеріали</li><li>Підбір референсів і предметів</li></ul><p class="mt-auto border-t border-ink/10 pt-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60">грн/м²: квартира 550 · будинок 660 · комерційне 715</p></article>
+          <article class="surface-card flex flex-col border border-accent/30 dark:border-dark-accent/30"><p class="eyebrow">03 / Втілення</p><h2 class="text-2xl">Під ключ із авторським наглядом</h2><p class="mt-3 text-sm text-ink/70 dark:text-dark-ink/70">Детальна документація та підтримка для впевненого втілення задуму.</p><ul class="mt-6 space-y-3 text-sm"><li>Усе з пакета «Дизайн-проєкт»</li><li>Креслення та специфікації</li><li>Авторський супровід</li></ul><p class="mt-auto border-t border-ink/10 pt-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60">грн/м²: квартира 850 · будинок 1 020 · комерційне 1 105</p></article>
         </div>
         <p class="mt-5 text-xs text-ink/60 dark:text-dark-ink/60">Фінальний обсяг робіт і вартість узгоджуються окремо.</p>
+      </section>
+      <section class="bg-surface py-16 dark:bg-dark-surface sm:py-20" aria-labelledby="calculator-heading">
+        <div class="site-container">
+          <div class="mb-8 max-w-2xl">
+            <p class="eyebrow">Орієнтовна вартість</p>
+            <h2 id="calculator-heading">Калькулятор послуг</h2>
+          </div>
+          <div class="grid gap-6 lg:grid-cols-[1fr_.72fr]">
+            <form class="surface-card grid gap-5 sm:grid-cols-2" data-cost-calculator novalidate>
+              <div>
+                <label class="mb-2 block text-sm font-semibold" for="area-input">Площа (м²)</label>
+                <input id="area-input" name="area" type="text" inputmode="decimal" autocomplete="off" placeholder="Наприклад, 60" aria-describedby="area-error" class="min-h-11 w-full rounded-xl border border-ink/20 bg-canvas px-4 py-3 text-ink outline-none transition placeholder:text-ink/40 focus:border-accent focus:ring-2 focus:ring-accent/20 dark:border-dark-ink/20 dark:bg-dark-canvas dark:text-dark-ink dark:placeholder:text-dark-ink/40 dark:focus:border-dark-accent dark:focus:ring-dark-accent/20">
+                <p id="area-error" class="mt-2 min-h-5 text-sm text-error dark:text-dark-error" data-area-error></p>
+              </div>
+              <div>
+                <label class="mb-2 block text-sm font-semibold" for="type-select">Тип приміщення</label>
+                <select id="type-select" name="type" aria-describedby="type-error" class="min-h-11 w-full rounded-xl border border-ink/20 bg-canvas px-4 py-3 text-ink outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20 dark:border-dark-ink/20 dark:bg-dark-canvas dark:text-dark-ink dark:focus:border-dark-accent dark:focus:ring-dark-accent/20">
+                  <option value="">Оберіть тип</option>
+                  <option value="Квартира">Квартира</option>
+                  <option value="Будинок">Будинок</option>
+                  <option value="Комерційне">Комерційне приміщення</option>
+                </select>
+                <p id="type-error" class="mt-2 min-h-5 text-sm text-error dark:text-dark-error" data-type-error></p>
+              </div>
+              <div class="sm:col-span-2">
+                <label class="mb-2 block text-sm font-semibold" for="package-select">Пакет</label>
+                <select id="package-select" name="package" aria-describedby="package-error" class="min-h-11 w-full rounded-xl border border-ink/20 bg-canvas px-4 py-3 text-ink outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20 dark:border-dark-ink/20 dark:bg-dark-canvas dark:text-dark-ink dark:focus:border-dark-accent dark:focus:ring-dark-accent/20">
+                  <option value="">Оберіть пакет</option>
+                </select>
+                <p id="package-error" class="mt-2 min-h-5 text-sm text-error dark:text-dark-error" data-package-error></p>
+              </div>
+            </form>
+            <div class="surface-card flex flex-col justify-between" aria-live="polite" aria-atomic="true" data-calculator-result>
+              <div>
+                <p class="eyebrow">Розрахунок</p>
+                <p class="font-sans text-sm font-semibold text-ink/65 dark:text-dark-ink/65" data-calculation-hint>Заповніть площу, тип приміщення та пакет</p>
+                <p class="mt-3 hidden text-3xl font-semibold text-accent dark:text-dark-accent" data-calculation-sum></p>
+                <p class="mt-2 hidden text-sm text-ink/75 dark:text-dark-ink/75" data-calculation-formula></p>
+              </div>
+              <p class="mt-6 text-xs text-ink/60 dark:text-dark-ink/60">Орієнтовний розрахунок лише послуг дизайну. Матеріали, меблі та ремонтні роботи не враховані</p>
+              <button type="button" class="button-primary mt-6 w-full disabled:cursor-not-allowed disabled:opacity-50" data-application-button disabled>Залишити заявку</button>
+            </div>
+          </div>
+        </div>
       </section>
       <section class="bg-surface py-16 dark:bg-dark-surface sm:py-20">
         <div class="site-container grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
@@ -76,5 +120,6 @@
       </div>
       <div class="site-container border-t border-ink/10 py-5 text-xs text-ink/60 dark:border-dark-ink/10 dark:text-dark-ink/60"><p>© 2026 Простір.</p></div>
     </footer>
+    <script src="js/calculator.js" defer></script>
   </body>
 </html>
