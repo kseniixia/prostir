@@ -79,6 +79,48 @@
     @apply rounded-2xl bg-surface p-6 shadow-soft dark:bg-dark-surface sm:p-8;
   }
 
+  .testimonials-swiper {
+    @apply min-w-0 overflow-hidden;
+  }
+
+  .testimonials-swiper .swiper-wrapper {
+    align-items: stretch;
+  }
+
+  .testimonials-swiper .swiper-slide {
+    height: auto;
+  }
+
+  .testimonials-nav {
+    @apply grid h-[44.1px] min-h-[44.1px] w-[44.1px] min-w-[44.1px] place-items-center rounded-full border border-ink/20 text-ink transition hover:border-accent hover:text-accent dark:border-dark-ink/25 dark:text-dark-ink dark:hover:border-dark-accent dark:hover:text-dark-accent;
+  }
+
+  .testimonials-nav:disabled {
+    @apply cursor-not-allowed opacity-40;
+  }
+
+  .testimonials-nav.swiper-button-lock,
+  .testimonials-pagination.swiper-pagination-lock {
+    @apply hidden;
+  }
+
+  .testimonials-pagination {
+    @apply flex min-h-11 items-center justify-center;
+  }
+
+  .testimonials-pagination .swiper-pagination-bullet {
+    @apply grid h-[44.1px] min-h-[44.1px] w-[44.1px] min-w-[44.1px] place-items-center rounded-full bg-transparent opacity-100;
+  }
+
+  .testimonials-pagination .swiper-pagination-bullet::before {
+    content: '';
+    @apply h-2 w-2 rounded-full bg-ink/25 dark:bg-dark-ink/25;
+  }
+
+  .testimonials-pagination .swiper-pagination-bullet-active::before {
+    @apply bg-accent dark:bg-dark-accent;
+  }
+
   .project-art {
     @apply relative flex min-h-64 items-end overflow-hidden rounded-2xl p-6 text-white sm:min-h-80;
   }
