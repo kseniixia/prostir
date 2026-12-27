@@ -1,0 +1,23 @@
+name: CI/CD
+on:
+  push:
+    branches: [main]
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run build:css
+      - name: Перевірка наявності ключових файлів
+        run: |
+          for f in index.html portfolio.html services.html about.html contact.html data.json robots.txt sitemap.xml css/tailwind.min.css; do
+            test -f «$f» || { echo «Немає файлу $f»; exit 1; }
+          done
+      - name: Перевірка data.json
+        run: node -e «JSON.parse(require(‘fs’).readFileSync(‘data.json’,’utf8’))»
+      - name: Перевірка синтаксису JavaScript
+        run: for f in js/*.js; do node —check «$f»; done
