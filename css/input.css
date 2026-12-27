@@ -108,8 +108,15 @@
     @apply flex min-h-11 items-center justify-center;
   }
 
+  #testimonials-pagination {
+    flex: none;
+    position: static;
+    width: auto;
+  }
+
   .testimonials-pagination .swiper-pagination-bullet {
     @apply grid h-[44.1px] min-h-[44.1px] w-[44.1px] min-w-[44.1px] place-items-center rounded-full bg-transparent opacity-100;
+    margin: 0 !important;
   }
 
   .testimonials-pagination .swiper-pagination-bullet::before {
