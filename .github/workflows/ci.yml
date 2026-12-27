@@ -18,6 +18,6 @@ jobs:
             test -f "$f" || { echo "Немає файлу $f"; exit 1; }
           done
       - name: Перевірка data.json
-        run: node -e "JSON.parse(require(‘fs’).readFileSync(‘data.json’,’utf8’))"
+        run: node -e "JSON.parse(require('fs').readFileSync('data.json','utf8'))"
       - name: Перевірка синтаксису JavaScript
-        run: for f in js/*.js; do node --check "$f»\"; done
+        run: for f in js/*.js; do node --check "$f"; done
