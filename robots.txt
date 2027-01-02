@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prostir-dnipro.vercel.app/sitemap.xml
+Sitemap: https://prostir-ua.vercel.app/sitemap.xml
